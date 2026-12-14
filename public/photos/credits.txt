@@ -1,0 +1,36 @@
+﻿Photo credits — Wikimedia Commons (free licences)
+=================================================
+All photos downloaded via scripts/get-photos.ps1 (Commons API, thumbnail renders).
+
+pincho-hero.jpg    "A plate of tapas in the Andes, Finca Yaruqui Embajada de España en Ecuador,
+                    Spain Consulate 2019 event.jpg" — CC BY-SA 4.0
+                    https://commons.wikimedia.org/wiki/File:A_plate_of_tapas_in_the_Andes,_Finca_Yaruqui_Embajada_de_España_en_Ecuador,_Spain_Consulate_2019_event.jpg
+
+steps-pincho.jpg   "Free tapas that came with a beer in Valdemoro, Spain.jpg" — CC0
+                    https://commons.wikimedia.org/wiki/File:Free_tapas_that_came_with_a_beer_in_Valdemoro,_Spain.jpg
+
+amigos.jpg         "Restaurant Swan Lake Beer, Agano-shi, Niigata-pref, Japan (Unsplash).jpg" — CC0
+                    https://commons.wikimedia.org/wiki/File:Restaurant_Swan_Lake_Beer,_Agano-shi,_Niigata-pref,_Japan_(Unsplash).jpg
+
+dish-raclette.jpg  "Raclette en Lille.jpg" — CC BY-SA 4.0
+                    https://commons.wikimedia.org/wiki/File:Raclette_en_Lille.jpg
+
+dish-potato.jpg    "Patatas Bravas - Terraza.JPG" — CC BY-SA 3.0
+                    https://commons.wikimedia.org/wiki/File:Patatas_Bravas_-_Terraza.JPG
+
+dish-shrimp.jpg    "Shrimp Appetizer.jpg" — CC BY-SA 4.0
+                    https://commons.wikimedia.org/wiki/File:Shrimp_Appetizer.jpg
+
+dish-cazuela.jpg   "2021-12-03 Irish Stew, Trimingham, Norfolk.JPG" — CC BY-SA 4.0
+                    https://commons.wikimedia.org/wiki/File:2021-12-03_Irish_Stew,_Trimingham,_Norfolk.JPG
+
+dish-tuna.jpg      "Composed salad with shrimp tuna vegetables and fruit on a square plate.jpg" — CC BY-SA 4.0
+                    https://commons.wikimedia.org/wiki/File:Composed_salad_with_shrimp_tuna_vegetables_and_fruit_on_a_square_plate.jpg
+
+dish-beer.jpg      "Alliantie van Biertapperijen beer glass.jpg" — CC BY 4.0
+                    https://commons.wikimedia.org/wiki/File:Alliantie_van_Biertapperijen_beer_glass.jpg
+
+bar-interior.jpg   "(Bodega Peñacoba bodega histórica del siglo XV Bar de tapas y restaurante) pic.0bbb05.jpg" — CC BY-SA 4.0
+                    https://commons.wikimedia.org/wiki/File:(Bodega_Peñacoba_bodega_histórica_del_siglo_XV_Bar_de_tapas_y_restaurante)_pic.0bbb05.jpg
+
+CC BY / CC BY-SA photos require attribution — shown here and in the site footer.
